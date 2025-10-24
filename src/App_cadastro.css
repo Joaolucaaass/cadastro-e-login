@@ -1,0 +1,93 @@
+body {
+  font-family: Arial, sans-serif;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+}
+
+.login-container {
+  background: #d9d9d9;
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  width: 320px;
+}
+
+h1 {
+  font-family: 'Impact', sans-serif;
+  font-size: 36px;
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  text-align: left;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="password"] {
+  width: 100%;
+  padding: 6px;
+  margin-top: 3px;
+  border: none;
+  border-radius: 4px;
+}
+
+.options {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+button {
+  width: 100%;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  padding: 8px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 8px;
+}
+
+.social {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin: 10px 0;
+}
+
+.social img {
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+}
+
+small {
+  font-size: 12px;
+}
+
+a {
+  color: blue;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+.double {
+  display: flex;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.double input {
+  width: 140px;
+}
